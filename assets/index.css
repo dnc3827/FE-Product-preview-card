@@ -1,0 +1,95 @@
+body {
+    font-family:'Montserrat', sans-serif;
+    background-color: hsl(30, 38%, 92%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    display: flex;
+    max-width: 700px;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.card__header {
+    flex: 1;
+}
+
+.card__img {
+    max-width: 300px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block; /* Loại bỏ khoảng trắng dưới ảnh */
+}
+
+.card__body {
+    flex: 1;
+    padding: 30px;
+}
+
+.card__category {
+    color: hsl(228, 12%, 48%);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.card__desc {
+    color: hsl(228, 12%, 48%);
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 20px 0;
+}
+
+.card__price {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.current {
+    font-size: 32px;
+    color: hsl(158, 36%, 37%);
+    font-weight: 700;
+}
+
+.old {
+    text-decoration: line-through;
+    color: hsl(228, 12%, 48%);
+    font-weight: 500;
+}
+
+.card__btn {
+    display: flex;
+    justify-content: center;
+    padding: 20px 15px;
+    background-color: hsl(158, 36%, 37%);
+    border-radius: 8px;
+    color: white;
+    font-weight: 700;
+}
+
+.card__btn i {
+    display: flex;
+    margin-right: 10px;
+    align-items: center;
+}
+
+@media (max-width: 600px){
+    .card {
+        max-width: 350px;
+        flex-direction: column;
+    }
+    .card__img {
+        max-width: 100%;
+        height: 240px;
+    }
+}
+
+
+
